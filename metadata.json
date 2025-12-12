@@ -1,0 +1,7 @@
+{
+  "name": "VitaLens",
+  "description": "AI-powered health guardian that analyzes food labels to provide personalized nutrition verdicts.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
